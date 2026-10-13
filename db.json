@@ -24,5 +24,13 @@
       "category": "C",
       "id": 4
     }
+  ],
+  "users": [
+    {
+      "email": "tuananhgreat123@gmail.com",
+      "password": "$2a$10$Rvx75qoPH7w5ZHplktP5aeFVT09MVlK4a1SSEr5JatC02RRg.XVnK",
+      "name": "Lê Văn Tuấn Anh PH 6 5 2 4 0",
+      "id": 1
+    }
   ]
 }
