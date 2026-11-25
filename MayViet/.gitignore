@@ -1,0 +1,14 @@
+# Cấu hình riêng từng máy (nếu có mật khẩu database)
+configs/env.local.php
+
+# Ảnh người dùng/admin upload khi chạy thật (giữ lại thư mục)
+assets/uploads/san_pham/*
+!assets/uploads/san_pham/.gitkeep
+
+# File hệ thống / trình soạn thảo
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.zip
