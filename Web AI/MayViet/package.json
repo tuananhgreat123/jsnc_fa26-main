@@ -1,0 +1,12 @@
+{
+  "name": "may-viet",
+  "version": "1.0.0",
+  "description": "Mây Việt – website đặt tour du lịch (HTML + JS + axios + json-server)",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000",
+    "db": "json-server --watch db.json --port 3000"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
