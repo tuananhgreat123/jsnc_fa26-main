@@ -3,6 +3,16 @@
 Đồ án môn PHP · mô hình **MVC thuần (OOP)** · PHP + MySQL (PDO) + Bootstrap 5.
 Giao diện xanh – trắng, chuyển động mượt, nhiều tính năng giữ chân khách hàng.
 
+## 👥 Thành viên & phân công công việc
+
+| Thành viên | Phần phụ trách | Chức năng chính |
+|---|---|---|
+| **Lê Văn Tuấn Anh** | Giao diện khách hàng, nội dung & bảng xếp hạng | Giao diện xanh – trắng & chuyển động, trang chủ, tìm kiếm/lọc/chi tiết tour, cẩm nang SEO, bảng xếp hạng |
+| **Nguyễn Văn Trường** | Tài khoản, giỏ tour, đặt tour, voucher & mini-game | Đăng ký/đăng nhập, giỏ tour, yêu thích, đặt tour & đơn hàng, mã giảm giá, đánh giá, mini-game nhận quà |
+| **Nguyễn Kim Huy** | Quản trị, cơ sở dữ liệu, cây thành tích & hạng thành viên | Thiết kế CSDL & tự cài đặt, khu quản trị (admin), routes/cấu hình, cây thành tích, hạng thành viên |
+
+👉 Chi tiết từng người (chức năng, danh sách file Controller/Model/View phụ trách, khối lượng): **[docs/PHAN_CONG_CONG_VIEC.md](docs/PHAN_CONG_CONG_VIEC.md)**
+
 ## 🚀 Chạy web (không cần cấu hình gì)
 
 Web **tự dò đường dẫn** và **tự tạo database + nạp dữ liệu** ở lần chạy đầu tiên.
